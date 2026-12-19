@@ -1,43 +1,73 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Terminal Portfolio | Prabin Bhattarai</title>
-    <meta name="description" content="Prabin Bhattarai's Interactive developer portfolio in a terminal format. Showcasing projects, skills, and experience etc." />
+    <title>Prabin Bhattarai | Full Stack Developer for Hire (React, Next.js, Node.js), Kathmandu, Nepal</title>
+    <meta name="description" content="Prabin Bhattarai is a full stack developer in Kathmandu, Nepal, open to full-time roles and freelance projects. Builds production healthcare and EdTech platforms with React, Next.js, Node.js, TypeScript, PostgreSQL and React Native." />
     <meta name="author" content="Prabin Bhattarai" />
-    <meta name="keywords" content="developer portfolio, terminal portfolio, interactive resume, hacker style, coding portfolio, web developer, Prabin Bhattarai" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#f4f4f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://www.prabin-bhattarai.com.np/" />
+    <link rel="icon" href="/favicon.ico" />
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Terminal Portfolio | Prabin Bhattarai" />
-    <meta property="og:description" content="Prabin Bhattarai's Interactive developer portfolio in a terminal format. Showcasing projects, skills, and experience etc." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://prabin-bhattarai.com.np/pp.png" />
-    <meta property="og:url" content="https://prabin-bhattarai.com.np/" />
-
-    <!-- Twitter Card Meta Tags -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Prabin Bhattarai" />
+    <meta property="og:title" content="Prabin Bhattarai | Full Stack Developer" />
+    <meta property="og:description" content="Full stack developer building healthcare and education software in Nepal. React, Next.js, Node.js, PostgreSQL." />
+    <meta property="og:url" content="https://www.prabin-bhattarai.com.np/" />
+    <meta property="og:image" content="https://www.prabin-bhattarai.com.np/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="profile:first_name" content="Prabin" />
+    <meta property="profile:last_name" content="Bhattarai" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@prabin_bhattarai" />
-    <meta name="twitter:title" content="Terminal Portfolio | Prabin Bhattarai" />
-    <meta name="twitter:description" content="Prabin Bhattarai's Interactive developer portfolio in a terminal format. Showcasing projects, skills, and experience etc." />
-    <meta name="twitter:image" content="https://prabin-bhattarai.com.np/logo.png" />
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://prabin-bhattarai.com.np" />
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/favicon.ico" />
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  </head>
+    <meta name="twitter:title" content="Prabin Bhattarai | Full Stack Developer" />
+    <meta name="twitter:description" content="Full stack developer building healthcare and education software in Nepal. React, Next.js, Node.js, PostgreSQL." />
+    <meta name="twitter:image" content="https://www.prabin-bhattarai.com.np/og.png" />
 
+    <link rel="preload" as="image" href="/portrait.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Structured data so search engines understand who this page is about and the work it covers. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://www.prabin-bhattarai.com.np/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Prabin Bhattarai",
+          "jobTitle": "Full Stack Developer",
+          "image": "https://www.prabin-bhattarai.com.np/portrait.jpg",
+          "url": "https://www.prabin-bhattarai.com.np/",
+          "email": "mailto:pro.victus07@gmail.com",
+          "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+          "worksFor": { "@type": "Organization", "name": "AccessWorld Tech Pvt Ltd", "url": "https://www.accessworld.net" },
+          "alumniOf": { "@type": "Organization", "name": "Note Swift Pvt. Ltd.", "url": "https://noteswift.in" },
+          "knowsAbout": [
+            "Full Stack Development", "React", "Next.js", "TypeScript", "JavaScript", "Node.js", "Express",
+            "PostgreSQL", "Prisma", "MongoDB", "React Native", "Expo", "REST APIs", "API Gateway",
+            "Healthcare software", "EdTech", "Multi-tenant SaaS", "AI chatbots", "Machine Learning", "Python"
+          ],
+          "sameAs": [
+            "https://github.com/probeen007",
+            "https://www.linkedin.com/in/prabin-bhattarai-78127b257/"
+          ]
+        }
+      }
+    </script>
+
+    <!-- Cinematic dark by default; a saved light choice wins. Runs before paint to avoid a flash. -->
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light") document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
+  </head>
   <body>
     <div id="root"></div>
-    
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,0 +1,37 @@
+# Prabin Bhattarai
+
+> Full stack developer in Kathmandu, Nepal, open to full-time roles and freelance projects. Builds healthcare and EdTech platforms with React, Next.js, Node.js, TypeScript, PostgreSQL and React Native. Junior Full Stack Developer at AccessWorld Tech Pvt Ltd since August 2026, working on the Swostha healthcare platform.
+
+## Summary
+
+- Name: Prabin Bhattarai
+- Role: Full Stack Developer
+- Location: Kathmandu, Nepal
+- Education: Bachelor of Science in Computer Science (in progress), King's College, Kathmandu, affiliated with Westcliff University, USA
+- Current employer: AccessWorld Tech Pvt Ltd (cloud provider, Lalitpur), on the Swostha platform
+- Core skills: React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, React Native, Expo, API gateways and BFF design, multi-tenant security, testing (unit, e2e, k6), AI chatbots, Python, OpenCV
+- Contact: pro.victus07@gmail.com
+- GitHub: https://github.com/probeen007
+- LinkedIn: https://www.linkedin.com/in/prabin-bhattarai-78127b257/
+
+## Work
+
+- [Swostha](https://swostha.com): Hospital information system and patient app for Nepal (appointments, teleconsultation, pharmacy, medical records). Prabin built the patient complaints module end to end, versioned teleconsult terms with a doctor pre-join room, pharmacy delivery pricing and expired-batch guards, prescription PDFs and appointment queue override reviews. Stack: TypeScript, Next.js, Node.js, PostgreSQL, Prisma, API gateway, mTLS.
+- [Note Swift](https://noteswift.in): EdTech platform used by 8,000+ NEB students with 29K+ app downloads. Full Stack Engineer, March to August 2026. Built the School Management Cloud, not yet launched (exams, report cards, admissions with eSewa payments, library, SMS wallet, analytics), a security hardening pass with cross-tenant and k6 load tests, the SikAI chatbot and LaTeX mindmaps in the React Native student app, and the teacher mindmap editor.
+- [Mero Link](https://mero-link.vercel.app): Link-in-bio builder Prabin co-founded in 2024 and still runs. Next.js 15, React 19, MongoDB, self-hosted with Docker and PM2.
+
+## Other projects
+
+- [PII Encryption Middleware](https://github.com/probeen007/Db-encryption-middleware): registry-driven field-level encryption for patient data.
+- [DriveSync](https://goms-software.vercel.app): garage management system (MERN, Puppeteer PDFs).
+- [Mailuto](https://mailuto.vercel.app): recurring email scheduling SaaS (Next.js, MongoDB, Resend).
+- [Driver Drowsiness Detection](https://github.com/probeen007/Advance-Drowsiness-Detection-system): real-time computer vision (Python, OpenCV).
+- [DermaV1](https://github.com/probeen007/ML-Dermav1): skin disease image classifier (Python, ML).
+
+## Exhibitions and certificates
+
+- Showcased a medical delivery drone, built from scratch, at the FETE National Exhibition (2024)
+- Supervised Machine Learning, DeepLearning.AI (2026)
+- Hard Parts of AI: Neural Networks, Frontend Masters (2025)
+- Full Stack for Front-End Engineers, Frontend Masters (2024)
+- CS50x, Harvard University (2024)

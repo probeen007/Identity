@@ -1,23 +1,29 @@
-
-# Allow all search engine crawlers
 User-agent: *
 Allow: /
 
-# Sitemap location - update this with your actual domain when deployed
-Sitemap: https://your-domain.com/sitemap.xml
-
-# Allow specific crawlers with more permission
-User-agent: Googlebot
+# AI search and assistant crawlers are welcome.
+User-agent: GPTBot
 Allow: /
 
-User-agent: Bingbot
+User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: Twitterbot
+User-agent: ChatGPT-User
 Allow: /
 
-User-agent: facebookexternalhit
+User-agent: PerplexityBot
 Allow: /
 
-# Disallow sensitive paths
-Disallow: /admin/
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.prabin-bhattarai.com.np/sitemap.xml

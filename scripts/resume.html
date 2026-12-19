@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Prabin Bhattarai - Resume</title>
+<style>
+  @font-face { font-family: Geist; src: url("../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2"); font-weight: 100 900; }
+  @page { size: A4; margin: 10mm 13mm; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 9.2pt/1.37 Geist, Arial, sans-serif; color: #18181b; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #d6381c; padding-bottom: 7pt; }
+  h1 { font-size: 22pt; letter-spacing: -0.03em; line-height: 1; }
+  .title { font-size: 11pt; color: #d6381c; font-weight: 600; margin-top: 4pt; }
+  .contact { text-align: right; font-size: 8.8pt; color: #3f3f46; line-height: 1.55; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font-size: 8.8pt; text-transform: uppercase; letter-spacing: 0.12em; color: #d6381c; margin: 9pt 0 4pt; }
+  p.summary { color: #27272a; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; font-weight: 600; }
+  .row span:last-child { font-weight: 400; color: #52525b; white-space: nowrap; }
+  .sub { color: #52525b; font-size: 9pt; margin-bottom: 2pt; }
+  ul { padding-left: 12pt; margin: 2pt 0 6pt; }
+  li { margin-bottom: 1.6pt; }
+  .skills div { margin-bottom: 2pt; }
+  .skills b { display: inline-block; width: 92pt; }
+  .proj { margin-bottom: 4pt; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Prabin Bhattarai</h1>
+    <div class="title">Full Stack Developer</div>
+  </div>
+  <div class="contact">
+    Kathmandu, Nepal · <a href="mailto:pro.victus07@gmail.com">pro.victus07@gmail.com</a><br />
+    <a href="https://www.prabin-bhattarai.com.np">prabin-bhattarai.com.np</a> · <a href="https://github.com/probeen007">github.com/probeen007</a><br />
+    <a href="https://www.linkedin.com/in/prabin-bhattarai-78127b257/">linkedin.com/in/prabin-bhattarai-78127b257</a>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p class="summary">Full stack developer building production healthcare and EdTech platforms. I own features from PostgreSQL schema and Fastify services through a policy-secured API gateway to Next.js and React Native interfaces, with automated tests at every layer. Open to full-time roles and freelance projects.</p>
+
+<h2>Education</h2>
+<div class="row"><span>Bachelor of Science in Computer Science, King's College, Kathmandu</span><span>In progress</span></div>
+<div class="sub">Affiliated with Westcliff University, USA</div>
+
+<h2>Experience</h2>
+<div class="row"><span>Junior Full Stack Developer, AccessWorld Tech Pvt Ltd</span><span>Aug 2026 - Present</span></div>
+<div class="sub">Swostha digital health platform · Kathmandu, on-site</div>
+<ul>
+  <li>Build pharmacy, appointments, telemedicine and vaccination modules across database, API gateway, BFF and two Next.js portals (English and Nepali).</li>
+  <li>Delivered the patient complaints module end to end: schema, gateway policy, BFF relays, admin inbox and patient forms.</li>
+  <li>Wrote 23 Rego (OPA) authorization policies enforced at the gateway; JWT validation and rate limiting with Fastify and Redis.</li>
+  <li>Built LiveKit video consultations with a server-held pre-join room, versioned consent terms and automatic refunds.</li>
+  <li>Implemented pharmacy safety checks (expired-batch refusal, allergy conflicts) and checkout delivery pricing; tested with Vitest, Playwright and axe.</li>
+</ul>
+<div class="row"><span>Full Stack Engineer, Note Swift Pvt. Ltd.</span><span>Mar 2026 - Aug 2026</span></div>
+<div class="sub">EdTech platform serving 8,000+ NEB students · Remote, part-time</div>
+<ul>
+  <li>Built the multi-tenant School Management Cloud single-handedly (pre-launch): exams, report cards, admissions with eSewa payments, library, SMS and analytics.</li>
+  <li>Hardened tenant isolation with a cross-tenant security test suite on every route and k6 load tests.</li>
+  <li>Shipped the SikAI study assistant, KaTeX math rendering and QR login in the React Native (Expo) app, downloaded 29K+ times.</li>
+  <li>Built the school admin, parents and student web portals (Next.js) and the teacher mindmap editor; Node.js, Express, MongoDB, Socket.IO backend.</li>
+</ul>
+<div class="row"><span>Co-founder, Mero Link</span><span>2024 - Present</span></div>
+<ul>
+  <li>Sole engineer of a link-in-bio platform on Next.js 15, React 19, NextAuth and MongoDB: editor, themes, analytics, custom domains.</li>
+  <li>Ran and remediated a security audit: SSRF-safe image fetching, sandboxed embeds, rate-limited click tracking.</li>
+</ul>
+
+<h2>Selected projects</h2>
+<div class="proj"><b>MITRA Learning Solutions</b> (client): unlock-code gated learning kits, admin dashboard and quote orders; Next.js, Drizzle, Neon Postgres, Cloudflare R2, security abuse tests.</div>
+<div class="proj"><b>Bhattarai Kitchenware</b> (live store): catalogue, cart, Stripe payments, Google sign-in and admin dashboard; Next.js, Prisma.</div>
+<div class="proj"><b>Medical delivery drone</b>: robotics research intern, New Horizon School. Built from scratch with autonomous navigation; showcased at the FETE National Exhibition (2024).</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <div><b>Frontend</b>TypeScript, React, Next.js, Tailwind CSS, React Native, Expo</div>
+  <div><b>Backend</b>Node.js, Fastify, Express, REST APIs, BFF architecture, Socket.IO</div>
+  <div><b>Data and infra</b>PostgreSQL, Prisma, MongoDB, Redis, Docker</div>
+  <div><b>Security, quality</b>OPA / Rego, JWT, multi-tenant isolation, Vitest, Playwright, k6, accessibility (axe)</div>
+  <div><b>Other</b>LiveKit (WebRTC), i18n, eSewa and Stripe payments, Python, OpenCV</div>
+</div>
+
+<h2>Certificates</h2>
+<p>Supervised Machine Learning, DeepLearning.AI (2026) · Hard Parts of AI: Neural Networks, Frontend Masters (2025) · Full Stack for Front-End Engineers, Frontend Masters (2024) · CS50x, Harvard University (2024)</p>
+</body>
+</html>
