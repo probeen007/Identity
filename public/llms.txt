@@ -1,6 +1,6 @@
 # Prabin Bhattarai
 
-> Full stack developer in Kathmandu, Nepal, open to full-time roles and freelance projects. Builds healthcare and EdTech platforms with React, Next.js, Node.js, TypeScript, PostgreSQL and React Native. Junior Full Stack Developer at AccessWorld Tech Pvt Ltd since August 2026, working on the Swostha healthcare platform.
+> Full stack developer in Kathmandu, Nepal, open to full-time roles and freelance projects. Builds production web apps, mobile apps, APIs and SaaS platforms with React, Next.js, Node.js, TypeScript, PostgreSQL and React Native. Junior Full Stack Developer at AccessWorld Tech Pvt Ltd since August 2026, working on the Swostha healthcare platform.
 
 ## Summary
 

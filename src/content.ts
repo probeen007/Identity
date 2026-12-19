@@ -8,7 +8,7 @@ export const profile = {
   portrait: "/portrait.webp",
   headline: "I build production software, from database to interface.",
   intro:
-    "Full stack developer shipping healthcare and EdTech platforms used by thousands. React, Next.js, Node.js, PostgreSQL and React Native.",
+    "Full stack developer shipping web apps, mobile apps, APIs and SaaS products used by thousands. React, Next.js, Node.js, PostgreSQL and React Native.",
   availability: "Open to roles and projects",
   resume: "/Prabin-Bhattarai-Resume.pdf",
   bio: "Prabin Bhattarai is a full stack developer based in Kathmandu, Nepal. Prabin currently engineers the Swostha digital health platform at AccessWorld Tech, previously led development of the School Management Cloud at Note Swift, and co-founded Mero Link. Core expertise spans React, Next.js, Node.js, PostgreSQL and React Native.",
