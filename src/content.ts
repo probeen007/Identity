@@ -8,10 +8,10 @@ export const profile = {
   portrait: "/portrait.webp",
   headline: "I build production software, from database to interface.",
   intro:
-    "Full stack developer shipping web apps, mobile apps, APIs and SaaS products used by thousands. React, Next.js, Node.js, PostgreSQL and React Native.",
+    "Full stack developer and software engineer shipping web apps, mobile apps, APIs and SaaS products used by thousands. React, Next.js, Node.js, TypeScript, PostgreSQL, React Native and AI agents.",
   availability: "Open to roles and projects",
   resume: "/Prabin-Bhattarai-Resume.pdf",
-  bio: "Prabin Bhattarai is a full stack developer based in Kathmandu, Nepal. Prabin currently engineers the Swostha digital health platform at AccessWorld Tech, previously led development of the School Management Cloud at Note Swift, and co-founded Mero Link. Core expertise spans React, Next.js, Node.js, PostgreSQL and React Native.",
+  bio: "Prabin Bhattarai is a full stack developer based in Kathmandu, Nepal. Prabin currently engineers the Swostha digital health platform at AccessWorld Tech, previously led development of the School Management Cloud at Note Swift, and co-founded Mero Link. Core expertise spans React, Next.js, Node.js, TypeScript, PostgreSQL, React Native and AI-assisted development with Claude Code.",
   links: {
     github: "https://github.com/probeen007",
     linkedin: "https://www.linkedin.com/in/prabin-bhattarai-78127b257/",
@@ -169,7 +169,10 @@ export const checklist = [
   {
     q: "Will Prabin fit our stack?",
     a: "Probably already does.",
-    evidence: ["TypeScript, React, Next.js, Node.js, Fastify, Express, PostgreSQL, Prisma, MongoDB, Redis, React Native"],
+    evidence: [
+      "TypeScript, JavaScript, React, Next.js, Node.js, Fastify, Express, PostgreSQL, Prisma, MongoDB (MERN stack), Redis, Docker, React Native",
+      "AI agent workflows with Claude Code: parallel agents, review steps and automated checks before anything ships",
+    ],
     link: "#skills",
   },
 ];
@@ -324,7 +327,7 @@ export const skills: { group: string; items: string[] }[] = [
   { group: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "React Native", "Expo"] },
   { group: "Backend", items: ["Node.js", "Fastify", "Express", "REST APIs", "BFF architecture", "Socket.IO"] },
   { group: "Data and infra", items: ["PostgreSQL", "Prisma", "MongoDB", "Redis", "Docker"] },
-  { group: "AI and ML", items: ["LLM integrations", "Python", "OpenCV", "Supervised learning"] },
+  { group: "AI and ML", items: ["Claude Code", "AI agent orchestration", "Agent harness engineering", "LLM integrations", "Python", "OpenCV", "Supervised learning"] },
   { group: "Engineering", items: ["Vitest, Playwright, k6", "OPA / Rego policies", "WebRTC (LiveKit)", "i18n (English, Nepali)", "Payments (eSewa, Stripe)"] },
 ];
 
@@ -341,3 +344,14 @@ export const credentials = [
   { title: "Full Stack for Front-End Engineers", by: "Frontend Masters", year: "2024", href: "https://static.frontendmasters.com/ud/c/ac7f75ba70/pApqiQbIWA/fullstack-v3.pdf" },
   { title: "CS50x: Introduction to Computer Science", by: "Harvard University", year: "2024", href: "https://certificates.cs50.io/b1823c88-0c96-47e8-aded-ea23c1bb5318.pdf?size=letter" },
 ];
+
+// A game I built, playable on this page. The build lives in public/play/slagsling.
+export const game = {
+  name: "Slagsling",
+  summary: "Slagsling is a browser game I built. You fly a salvage ship and swing a wrecking ball on a chain to smash drones. There are five sectors, with a boss at the end of each.",
+  controls: "Mouse or WASD to fly, P to pause. Best on a computer.",
+  stack: "TypeScript, Phaser 3, Vite, Claude Code",
+  src: "/play/slagsling/index.html",
+  poster: "/work/slagsling.webp",
+  clip: "/work/slagsling.mp4",
+};

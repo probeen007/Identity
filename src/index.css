@@ -578,3 +578,34 @@ h1.particles-live {
 @media (prefers-reduced-motion: reduce) {
   .prayer-flag { animation: none; }
 }
+
+/* ---------- Game ---------- */
+.orbit {
+  transform-origin: 20px 20px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orbit {
+    animation: orbit 4s linear infinite;
+  }
+}
+@keyframes orbit {
+  to {
+    transform: rotate(1turn);
+  }
+}
+.game-dialog {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: #0a1220;
+  color: #fff;
+}
+/* The dialog sits above the custom cursor, so give the normal one back. */
+.game-dialog,
+.game-dialog * {
+  cursor: auto !important;
+}
+html:has(.game-dialog[open]) {
+  overflow: hidden;
+}

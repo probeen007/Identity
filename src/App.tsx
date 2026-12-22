@@ -4,6 +4,7 @@ import { Contact, Credentials } from "./components/Contact";
 import { Experience, Robotics, Skills } from "./components/Experience";
 import { Hero } from "./components/Hero";
 import { Checklist, Process, Services } from "./components/Sell";
+import { Game } from "./components/Game";
 import { Nav } from "./components/Nav";
 import { Work } from "./components/Work";
 import { ScrollProgress } from "./components/fx";
@@ -34,6 +35,7 @@ export default function App() {
         <Process />
         <Robotics />
         <Credentials />
+        <Game />
       </main>
       <Contact />
     </>
