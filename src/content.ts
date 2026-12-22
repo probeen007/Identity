@@ -216,12 +216,12 @@ export const more: SideProject[] = [
     stack: "Next.js, Drizzle, Neon Postgres, Cloudflare R2",
   },
   {
-    name: "Bhattarai Kitchenware",
-    who: "Live, family business",
-    problem: "A kitchenware shop in Kapilvastu could only sell to people who walked through the door.",
-    solution: "A production online store with catalogue, cart, Stripe payments, Google sign-in and an admin dashboard with sales stats.",
-    stack: "Next.js, Prisma, Stripe, Firebase",
-    href: "https://bhattaraibhada.com.np",
+    name: "Mailuto",
+    who: "Live, payment reminder app",
+    problem: "Small businesses write the same rent, renewal and fee reminders by hand every month, and some get forgotten.",
+    solution: "Automatic reminder emails with a drag and drop editor, customer import from Excel, a date for each person and a history of every email sent.",
+    stack: "Next.js, TypeScript, MongoDB, Resend",
+    href: "https://www.mailutoo.com",
   },
   {
     name: "DriveSync",

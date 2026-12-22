@@ -24,7 +24,7 @@
 
 - [PII Encryption Middleware](https://github.com/probeen007/Db-encryption-middleware): registry-driven field-level encryption for patient data.
 - [DriveSync](https://goms-software.vercel.app): garage management system (MERN, Puppeteer PDFs).
-- [Mailuto](https://mailuto.vercel.app): recurring email scheduling SaaS (Next.js, MongoDB, Resend).
+- [Mailuto](https://www.mailutoo.com): automatic payment and renewal reminder emails (Next.js, MongoDB, Resend).
 - [Driver Drowsiness Detection](https://github.com/probeen007/Advance-Drowsiness-Detection-system): real-time computer vision (Python, OpenCV).
 - [DermaV1](https://github.com/probeen007/ML-Dermav1): skin disease image classifier (Python, ML).
 
