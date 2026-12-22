@@ -349,7 +349,7 @@ export const credentials = [
 export const game = {
   name: "Slagsling",
   summary: "Slagsling is a browser game I built. You fly a salvage ship and swing a wrecking ball on a chain to smash drones. There are five sectors, with a boss at the end of each.",
-  controls: "Mouse or WASD to fly, P to pause. Best on a computer.",
+  controls: "Mouse or WASD to fly, click or Space to throw, P to pause. Best on a computer.",
   stack: "TypeScript, Phaser 3, Vite, Claude Code",
   src: "/play/slagsling/index.html",
   poster: "/work/slagsling.webp",
